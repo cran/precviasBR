@@ -22,9 +22,8 @@ Conecta-se aos arquivos Parquet em cache usando lazy evaluation
 atraves do Apache Arrow. Pode funcionar totalmente offline se o diretorio local for fornecido.
 }
 \examples{
-if (arrow::codec_is_available("zstd")) {
+if (interactive() && arrow::codec_is_available("zstd")) {
   dados_ac <- read_precvias(uf = "AC")
   dados_rb <- read_precvias(code_muni = 1200401) |> dplyr::collect()
-  }
-
+}
 }

@@ -18,7 +18,7 @@ hospedados no Zenodo. Os arquivos sao salvos no diretorio de cache
 do usuario para evitar downloads repetidos.
 }
 \examples{
-
-caminho_ac <- download_precvias("AC")
-
+if (interactive()) {
+  caminho_ac <- download_precvias("AC")
+}
 }

@@ -7,10 +7,10 @@
 #' @param uf Sigla do estado (ex: "RS"), ou "all" para o Brasil inteiro. Padrao "all".
 #' @return O caminho do arquivo ou diretorio no cache local.
 #' @export
-#' @examples
-#'
-#' caminho_ac <- download_precvias("AC")
-#'
+##' @examples
+#' if (interactive()) {
+#'   caminho_ac <- download_precvias("AC")
+#' }
 
 download_precvias <- function(uf = "all") {
   uf <- toupper(uf)

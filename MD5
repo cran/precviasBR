@@ -1,9 +1,9 @@
-47127d6dc7c3e1550f3cd486f1789330 *DESCRIPTION
+5b82255dd3fa734818633c6af35abade *DESCRIPTION
 7c28bb04de9f1b3bf9d49f3069d76e93 *LICENSE
 2c24dbc8fddfd7328c4057b34d73a3dd *NAMESPACE
-09dc34582d5fa219ea60e2edbb535aaf *R/download_precvias.R
-d79246a7682eea2e52edfa564c622909 *R/read_precvias.R
+55297b65f55b4f1629f200767d34f743 *R/download_precvias.R
+0074d257c1882fbaf7014901ec4b2855 *R/read_precvias.R
 5241d1c2a77b6c0dceffd0da0e12253a *README.md
-d20e760949b1239830a4a72751134d77 *man/download_precvias.Rd
+44738bee380b4766ac669cdb625fdbe9 *man/download_precvias.Rd
 6b5f2a156c080b1b58bfecf5221819d8 *man/figures/logo.png
-c9e7c374a1a1c2115c48ebd745b0c40d *man/read_precvias.Rd
+689e71d1389aa27dd5acef6f51efe590 *man/read_precvias.Rd

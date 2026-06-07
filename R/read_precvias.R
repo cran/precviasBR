@@ -11,11 +11,10 @@
 #' @importFrom rlang .data
 #' @export
 #' @examples
-#' if (arrow::codec_is_available("zstd")) {
+#' if (interactive() && arrow::codec_is_available("zstd")) {
 #'   dados_ac <- read_precvias(uf = "AC")
 #'   dados_rb <- read_precvias(code_muni = 1200401) |> dplyr::collect()
-#'   }
-#'
+#' }
 
 read_precvias <- function(uf = "all", code_muni = NULL, dir_local = NULL) {
 
